@@ -1,0 +1,13 @@
+README.md
+pyproject.toml
+my_scraper_lib.egg-info/PKG-INFO
+my_scraper_lib.egg-info/SOURCES.txt
+my_scraper_lib.egg-info/dependency_links.txt
+my_scraper_lib.egg-info/requires.txt
+my_scraper_lib.egg-info/top_level.txt
+webscraper/__init__.py
+webscraper/parser.py
+webscraper/pipeline.py
+webscraper/scheduler.py
+webscraper/scraper.py
+webscraper/storage.py

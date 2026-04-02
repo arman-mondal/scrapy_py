@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scarapy_py"   # must be unique on PyPI
+version = "0.1.0"
+description = "A simple web scraper library"
+authors = [
+  { name="Arman Mondal", email="your@email.com" }
+]
+readme = "README.md"
+requires-python = ">=3.7"
+dependencies = [
+  "requests",
+  "beautifulsoup4"
+]
+
+[project.urls]
+"Homepage" = "https://github.com/yourusername/my-scraper"
